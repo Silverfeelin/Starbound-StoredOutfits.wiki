@@ -9,7 +9,7 @@ Empty storage items can be used to store your current cosmetic items in an item,
 ### Storing an outfit
 Empty storage items can be used to store your current cosmetic items in an item, unequipping them from your character.
 
-This assumes you have a new (empty) storage item.
+Storing an outfit assumes you have a new (empty) storage item, and that you have cosmetic items equipped.
 
 * Hold the empty storage item.
 * Activate the storage item (outside your inventory).
@@ -17,7 +17,9 @@ This assumes you have a new (empty) storage item.
 ![](https://raw.githubusercontent.com/Silverfeelin/Starbound-StoredOutfits/master/readme/holdItem.png)
 
 ### Swapping outfits
-This assumes you have a filled (used) storage item.
+Stored outfit items can be used to equip the stored outfit in one activation. Your current cosmetic items are stored in a new stored outfit item, to prevent losing items.
+
+Swapping outfits assumes you have a filled (used) storage item, and that you have cosmetic items equipped.
 
 * Hold the stored outfit item.
 * Activate the stored outfit item (outside your inventory)
