@@ -3,12 +3,28 @@ Certain data on the stored outfit item is encrypted, to prevent other players fr
 This does come with a setback. You can not share stored outfit items with other players that use the mod. You'll still have to share the items one by one.
 
 ## Protected data
-For each item in your stored outfit, the following item data is encrypted:
+For each item in your stored outfit, the following item data can be encrypted:
 * Name (item identifier).
-* Description (information in tooltip).
-* Short description (visual item name).
+* Description (information in tooltip)*.
+* Short description (visual item name)*.
 * Directives (recolor or drawable data).
 
+<i>*Not encrypted by default.</i>
+
+After your first use, together with the key being generated, a configuration will be added to your `starbound.config`. You may edit the `true` and `false` values to set encryption for the different item parameters.
+
+Note that this will only affect newly generated outfit items. Old outfit items can still be loaded (assuming you have the right encryption key).
+
+```json
+"storedOutfits": {
+  "encrypt": {
+    "name": true,
+    "description": false,
+    "directives": true,
+    "shortdescription": false
+  }
+}
+```
 ## RC4
 RC4 (Arcfour) is used to encrypt and decrypt the above described data. It's not as secure as other alternatives, so feel free to show me a pure Lua encryption library that's more secure! It should at least take hours upon days for people to crack, which people probably won't even bother putting the effort in.
 
