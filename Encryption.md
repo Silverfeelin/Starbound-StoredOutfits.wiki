@@ -11,7 +11,7 @@ For each item in your stored outfit, the following item data can be encrypted:
 
 <i>*Not encrypted by default.</i>
 
-After your first use, together with the key being generated, a configuration will be added to your `starbound.config`. You may edit the `true` and `false` values to set encryption for the different item parameters.
+After your first use, together with the key being generated, a configuration will be added to your `starbound.config`. You may edit the `true` and `false` values to set encryption for the different item parameters. Encrypting more data may cause outfits to load with a slight delay. For this reason, the item name and description aren't encrypted by default.
 
 Note that this will only affect newly generated outfit items. Old outfit items can still be loaded (assuming you have the right encryption key).
 
