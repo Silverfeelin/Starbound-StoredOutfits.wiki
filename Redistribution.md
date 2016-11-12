@@ -1,6 +1,8 @@
 You're free to include the `ItemInterfaces.pak` files from the [Release page](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases) in your own releases.
 
-Please do keep in mind that this packed mod contains the `LICENSE` file, also found in this repository. If you're going to alter or redistribute assets (you probably shouldn't need to), refer to [the license](https://github.com/Silverfeelin/Starbound-ItemInterfaces/blob/master/LICENSE).
+Please do keep in mind that this packed mod contains the `LICENSE` file, also found in this repository. If you're going to alter or redistribute assets (you probably shouldn't need to), refer to the license.
+
+[Stored Outfits License](https://github.com/Silverfeelin/Starbound-ItemInterfaces/blob/master/LICENSE)
 
 To keep it simple; repacking or just redistributing (parts of) the ItemInterfaces mod without the license is not allowed. Since the released mod pack contains the license, you don't need to add another copy of the license by hand.
 
