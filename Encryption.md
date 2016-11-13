@@ -18,9 +18,9 @@ Note that this will only affect newly generated outfit items. Old outfit items c
 ```json
 "storedOutfits": {
   "encrypt": {
-    "name": true,
+    "name": false,
     "description": false,
-    "directives": true,
+    "directives": false,
     "shortdescription": false
   }
 }
