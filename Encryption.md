@@ -4,10 +4,10 @@ This does come with a setback. You can not share stored outfit items with other 
 
 ## Protected data
 For each item in your stored outfit, the following item data can be encrypted:
-* Name (item identifier).
+* Name (item identifier)*.
 * Description (information in tooltip)*.
 * Short description (visual item name)*.
-* Directives (recolor or drawable data).
+* Directives (recolor or drawable data)*.
 
 <i>*Not encrypted by default.</i>
 
