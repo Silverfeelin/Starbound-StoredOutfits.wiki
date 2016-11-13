@@ -1,6 +1,9 @@
 Certain data on the stored outfit item can be encrypted, to prevent other players from stealing the stored items while you're holding them.
 
-This does come with a setback. You can not share stored outfit items with other players that use the mod. You'll still have to share the items one by one.
+This does come with two setbacks.
+
+* You can not share encrypted stored outfit items with other players that use the mod. You'll still have to share the items one by one.
+* When the item name or directives are encrypted, the inventory icon will not show the actual outfit.
 
 ## Protected data
 For each item in your stored outfit, the following item data can be encrypted:
