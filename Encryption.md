@@ -1,3 +1,9 @@
+## This functionality is no longer in the mod!
+**Starbound 1.3 removed the ability to read and write to the `starbound.config` file. This makes it quite tricky to manage your key and encryption options.**  
+**I never really heard of anyone using this feature anyways, so consider more of a little experiment I once did 😄.**
+
+---
+
 Certain data on the stored outfit item can be encrypted, to prevent other players from stealing the stored items while you're holding them.
 
 This does come with two setbacks.
