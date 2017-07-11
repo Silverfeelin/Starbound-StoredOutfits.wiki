@@ -2,9 +2,7 @@ The Stored Outfits mod is a mod that uses the `fossilbrush` script to run custom
 
 ### Requirements
 
-This mod requires the [Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases) mod.
-
-* [ItemInterfaces.pak (v1.0.0)](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases/download/v1.0.0/ItemInterfaces.pak)
+This mod requires the [Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases) mod. Make sure you grab the latest version!
 
 ### Installation
 
