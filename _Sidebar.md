@@ -2,9 +2,3 @@
 
 * [[Installation]]
 * [[Usage]]
-
-----
-
-### Other Useful Pages
-
-* [[Encryption]]
